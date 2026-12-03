@@ -1,5 +1,5 @@
-
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 
 const Color navy = Color(0xFF20304A);
 const Color teal = Color(0xFF2A9D8F);
@@ -27,6 +27,11 @@ class StudyOrganizerApp extends StatelessWidget {
       supportedLocales: const [
         Locale('ar'),
         Locale('en'),
+      ],
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
       ],
       home: const Directionality(
         textDirection: TextDirection.rtl,
@@ -75,7 +80,7 @@ class _HomePageState extends State<HomePage> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const Text(
-                'مرحباً بك 👋',
+                '👋 مرحبًا بك',
                 style: TextStyle(
                   fontSize: 25,
                   fontWeight: FontWeight.bold,
@@ -155,7 +160,9 @@ class _HomePageState extends State<HomePage> {
                 decoration: BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: const Color(0xFFE9EDF1)),
+                  border: Border.all(
+                    color: const Color(0xFFE9EDF1),
+                  ),
                 ),
                 child: Column(
                   children: [
@@ -269,7 +276,9 @@ class _StatCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: const Color(0xFFE9EDF1)),
+        border: Border.all(
+          color: const Color(0xFFE9EDF1),
+        ),
       ),
       child: horizontal
           ? Row(
