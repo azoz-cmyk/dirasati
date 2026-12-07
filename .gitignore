@@ -60,3 +60,6 @@ key.properties
 /my_new_app/
 
 build_log.txt
+
+# Local VS Code settings
+.vscode/settings.json
